@@ -1,7 +1,7 @@
 # Student Early-Warning System
 Data Mining (AIE323) final project, Project 3: Student Academic Performance & Risk Analysis
 
-Live app: <Streamlit link>
+Live app: <[Streamlit link](https://student-risk-ew.streamlit.app/)>
 
 ## Goal
 Predict a student's risk category (At risk / Average / Good) and final grade (G3)
