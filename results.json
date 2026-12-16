@@ -1,0 +1,155 @@
+{
+  "cv": {
+    "Baseline": {
+      "cv_macro_f1_mean": 0.236,
+      "cv_macro_f1_std": 0.0
+    },
+    "LogReg": {
+      "cv_macro_f1_mean": 0.518,
+      "cv_macro_f1_std": 0.046
+    },
+    "RandomForest": {
+      "cv_macro_f1_mean": 0.496,
+      "cv_macro_f1_std": 0.055
+    },
+    "GradBoost": {
+      "cv_macro_f1_mean": 0.512,
+      "cv_macro_f1_std": 0.024
+    }
+  },
+  "feature_selection": {
+    "top15_macro_f1": 0.46,
+    "top15_at_risk_recall": 0.3
+  },
+  "silhouette": {
+    "2": 0.227,
+    "3": 0.222,
+    "4": 0.14,
+    "5": 0.135,
+    "6": 0.146,
+    "7": 0.139
+  },
+  "chosen_k": 3,
+  "confusion_matrix_tuned_rf": [
+    [
+      8,
+      6,
+      6
+    ],
+    [
+      16,
+      31,
+      24
+    ],
+    [
+      1,
+      10,
+      28
+    ]
+  ],
+  "dataset": {
+    "students": 649,
+    "at_risk": 100,
+    "average": 355,
+    "good": 194,
+    "thresholds": "At risk G3<10, Average 10-13, Good 14+"
+  },
+  "best_model_by_macro_f1": "GradBoost",
+  "classification": {
+    "Baseline": {
+      "Accuracy": 0.546,
+      "Macro F1": 0.235,
+      "At-risk recall": 0.0
+    },
+    "LogReg": {
+      "Accuracy": 0.469,
+      "Macro F1": 0.451,
+      "At-risk recall": 0.45
+    },
+    "RandomForest": {
+      "Accuracy": 0.592,
+      "Macro F1": 0.437,
+      "At-risk recall": 0.1
+    },
+    "GradBoost": {
+      "Accuracy": 0.631,
+      "Macro F1": 0.56,
+      "At-risk recall": 0.3
+    },
+    "RandomForest (tuned, deployed)": {
+      "Accuracy": 0.515,
+      "Macro F1": 0.486,
+      "At-risk recall": 0.4
+    }
+  },
+  "regression": {
+    "Mean baseline": {
+      "MAE": 2.572,
+      "R2": -0.0
+    },
+    "Ridge": {
+      "MAE": 2.345,
+      "R2": 0.075
+    },
+    "RandomForest": {
+      "MAE": 2.302,
+      "R2": 0.076
+    }
+  },
+  "best_params": {
+    "model__max_depth": 5,
+    "model__n_estimators": 100
+  },
+  "cluster_means": {
+    "0": {
+      "studytime": 2.1,
+      "failures": 0.06,
+      "absences": 2.79,
+      "goout": 2.76,
+      "Dalc": 1.11,
+      "Walc": 1.63,
+      "freetime": 2.94,
+      "traveltime": 1.47,
+      "G3": 12.68
+    },
+    "1": {
+      "studytime": 1.68,
+      "failures": 0.08,
+      "absences": 5.08,
+      "goout": 4.06,
+      "Dalc": 2.4,
+      "Walc": 3.78,
+      "freetime": 3.56,
+      "traveltime": 1.68,
+      "G3": 11.18
+    },
+    "2": {
+      "studytime": 1.5,
+      "failures": 1.71,
+      "absences": 5.61,
+      "goout": 3.61,
+      "Dalc": 1.66,
+      "Walc": 2.55,
+      "freetime": 3.71,
+      "traveltime": 1.9,
+      "G3": 8.69
+    }
+  },
+  "top_features": {
+    "num__failures": 0.1235,
+    "cat__higher_no": 0.0633,
+    "cat__school_GP": 0.0622,
+    "cat__higher_yes": 0.0567,
+    "num__parent_edu": 0.0516,
+    "cat__school_MS": 0.0464,
+    "num__Medu": 0.0452,
+    "num__alcohol": 0.0359,
+    "num__absences": 0.0276,
+    "num__studytime": 0.0255
+  },
+  "with_G1_G2": {
+    "macro_f1": 0.758,
+    "at_risk_recall": 0.35
+  },
+  "deployed_model": "RandomForest (tuned): max_depth 5, 100 trees, class_weight balanced"
+}
